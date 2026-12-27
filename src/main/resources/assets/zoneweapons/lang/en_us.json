@@ -1,0 +1,14 @@
+{
+  "item.zoneweapons.poloz9": "«Полоз-9»",
+  "item.zoneweapons.ammo_9x19": "Патроны 9×19 мм",
+  "itemGroup.zoneweapons": "Оружие Зоны",
+  "category.zoneweapons": "Оружие Зоны",
+  "key.zoneweapons.reload": "Перезарядить",
+  "key.zoneweapons.inspect": "Осмотреть оружие",
+  "tooltip.zoneweapons.ammo": "В магазине: %s / %s",
+  "tooltip.zoneweapons.controls": "ПКМ — огонь, R — перезарядка, V — осмотр",
+  "hud.zoneweapons.ammo": "%s / %s  |  запас: %s",
+  "hud.zoneweapons.reloading": "Перезарядка…",
+  "death.attack.zoneweapons.bullet": "%1$s застрелен",
+  "death.attack.zoneweapons.bullet.player": "%1$s застрелен игроком %2$s"
+}

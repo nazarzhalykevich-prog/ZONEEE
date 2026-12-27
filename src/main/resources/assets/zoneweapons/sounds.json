@@ -1,0 +1,72 @@
+{
+  "weapon.shot": {
+    "sounds": [
+      "zoneweapons:weapon/shot"
+    ]
+  },
+  "weapon.reload": {
+    "sounds": [
+      "zoneweapons:weapon/reload"
+    ]
+  },
+  "weapon.mag_out": {
+    "sounds": [
+      "zoneweapons:weapon/mag_out"
+    ]
+  },
+  "weapon.mag_in": {
+    "sounds": [
+      "zoneweapons:weapon/mag_in"
+    ]
+  },
+  "weapon.bolt": {
+    "sounds": [
+      "zoneweapons:weapon/bolt"
+    ]
+  },
+  "weapon.empty": {
+    "sounds": [
+      "zoneweapons:weapon/empty"
+    ]
+  },
+  "weapon.draw": {
+    "sounds": [
+      "zoneweapons:weapon/draw"
+    ]
+  },
+  "weapon.holster": {
+    "sounds": [
+      "zoneweapons:weapon/holster"
+    ]
+  },
+  "impact.metal": {
+    "sounds": [
+      "zoneweapons:impact/metal"
+    ]
+  },
+  "impact.wood": {
+    "sounds": [
+      "zoneweapons:impact/wood"
+    ]
+  },
+  "impact.stone": {
+    "sounds": [
+      "zoneweapons:impact/stone"
+    ]
+  },
+  "impact.glass": {
+    "sounds": [
+      "zoneweapons:impact/glass"
+    ]
+  },
+  "impact.soft": {
+    "sounds": [
+      "zoneweapons:impact/soft"
+    ]
+  },
+  "impact.flesh": {
+    "sounds": [
+      "zoneweapons:impact/flesh"
+    ]
+  }
+}
